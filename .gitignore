@@ -1,0 +1,10 @@
+# Contenido propio de cada usuario
+contenido/
+data/
+logs/
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+*.db
+.venv/

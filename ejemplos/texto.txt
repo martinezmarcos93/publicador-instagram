@@ -1,0 +1,5 @@
+Este es un post de ejemplo.
+
+El texto va en un archivo .txt, con los saltos de línea tal como querés que se vean en Instagram.
+
+#Ejemplo #Python
